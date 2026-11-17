@@ -51,8 +51,8 @@ Telefone: +55 15 98122-3418
       Technical Lead
     </td>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/77246516?v=4" width="70"/><br/>
-      <a href="https://github.com/gabrieldeoliveira04">Gabriel Oliveira</a><br/>
+      <img src="https://avatars.githubusercontent.com/u/105138037?v=4" width="70"/><br/>
+      <a href="https://github.com/AntonioALino">Antônio Lino</a><br/>
       Full Stack Engineer
     </td>
   </tr>
