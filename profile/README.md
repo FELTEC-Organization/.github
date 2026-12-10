@@ -49,7 +49,7 @@ Criamos soluções personalizadas para diferentes necessidades da transformaçã
   <tr>
     <td width="50%" valign="top">
       <h3>💎 VALORES</h3>
-      - <strong>Integridade:</strong>strong> ética e transparência.
+      - <strong>Integridade:</strong> ética e transparência.
       - <strong>Confiança:</strong> relações sólidas.
       - <strong>Humildade:</strong> evolução contínua.
       - <strong>Segurança:</strong> proteção e responsabilidade.
