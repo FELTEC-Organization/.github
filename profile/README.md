@@ -58,25 +58,43 @@ Criamos soluções personalizadas para diferentes necessidades da transformaçã
 
 Aplicar nossos conhecimentos técnicos para gerar impacto real, com responsabilidade social e destinando parte dos lucros ao apoio de projetos sociais e missionários.
 
-## `04` · Tecnologias
+## `04` · Soluções & Entregáveis
 
-Selecionamos ferramentas e tecnologias de acordo com os desafios e objetivos de cada projeto.
+Transformamos necessidades de negócio em soluções digitais completas, combinando engenharia de software, design e estratégia para entregar produtos funcionais, escaláveis e orientados a resultados.
 
-**Frontend & Mobile**
+**Presença Digital**
+- Sites institucionais e páginas de conversão (Landing Pages).
+- Lojas virtuais e plataformas de e-commerce.
+- Catálogos digitais e páginas de produtos.
+- Estruturação técnica e otimização SEO/GEO.
 
-`React` · `Next.js` · `Angular` · `Vue.js` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `Tailwind CSS` · `Material UI` · `Android`
+**Sistemas & Aplicações**
+- Sistemas web personalizados para gestão empresarial.
+- Aplicações mobile e soluções multiplataforma.
+- Painéis administrativos e dashboards gerenciais.
+- Portais, plataformas e sistemas internos.
+- Modernização e evolução de sistemas existentes.
 
-**Backend**
+**Design & Experiência Digital**
+- Pesquisa e arquitetura de experiência do usuário (UX).
+- Design de interfaces (UI) e identidade visual digital.
+- Wireframes e protótipos navegáveis.
+- Design systems e bibliotecas de componentes.
+- Validação de fluxos e usabilidade.
 
-`C#` · `.NET` · `Node.js` · `NestJS` · `Java` · `Python` · `C++`
+**Integrações & Automação**
+- APIs e integração entre sistemas e plataformas.
+- Automação de processos e rotinas operacionais.
+- Chatbots e assistentes digitais.
+- Integração e sincronização de dados.
+- Desenvolvimento de funcionalidades sob medida.
 
-**Dados & Infraestrutura**
-
-`PostgreSQL` · `MySQL` · `MongoDB` · `SQL` · `NoSQL` · `Docker` · `Cloud` · `Git`
-
-**Produto & Qualidade**
-
-`Figma` · `Postman` · `APIs REST` · `UI/UX` · `Project Management`
+**Marketing & Visibilidade Digital**
+- Estratégias de SEO e GEO para mecanismos de busca.
+- Gestão de redes sociais e campanhas de anúncios.
+- Produção e edição de conteúdo audiovisual.
+- Criativos digitais e materiais de comunicação.
+- Consultoria e planejamento estratégico digital.
 
 ## `05` · Nossa equipe
 
