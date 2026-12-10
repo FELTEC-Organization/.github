@@ -35,37 +35,33 @@ Criamos soluções personalizadas para diferentes necessidades da transformaçã
 
 ## `03` · Nossa essência
 
-<div align="center">
-
 <table width="100%">
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3>🎯 MISSÃO</h3>
-      Conectar tecnologia, pessoas e propósito para desenvolver soluções digitais que transformam o cotidiano, promovendo eficiência, inovação e impacto positivo.
+      Conectar tecnologia, pessoas e propósito para criar soluções digitais que promovam eficiência, inovação e impacto positivo.
     </td>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3>🚀 VISÃO</h3>
-      Ser reconhecida como referência em qualidade, compromisso e responsabilidade na construção de soluções digitais inteligentes.
+      Ser referência em qualidade, compromisso e responsabilidade no desenvolvimento de soluções digitais inteligentes.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3>💎 VALORES</h3>
-      <strong>Integridade</strong> — ética e transparência em cada relação e entrega.<br/>
-      <strong>Confiança</strong> — relações sólidas com clientes, parceiros e equipe.<br/>
-      <strong>Humildade</strong> — aprendizado contínuo e evolução.<br/>
-      <strong>Segurança</strong> — responsabilidade com dados e informações.<br/>
-      <strong>Respeito</strong> — valorização de pessoas e ideias.<br/>
-      <strong>Responsabilidade</strong> — compromisso e excelência nas entregas.
+      - **Integridade:** ética e transparência.
+      - **Confiança:** relações sólidas.
+      - **Humildade:** evolução contínua.
+      - **Segurança:** proteção e responsabilidade.
+      - **Respeito:** valorização das pessoas.
+      - **Responsabilidade:** compromisso com resultados.
     </td>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3>🌎 PROPÓSITO</h3>
-      Aplicar nossos conhecimentos técnicos para gerar impacto real, com responsabilidade social e destinando parte dos lucros ao apoio de projetos sociais e missionários.
+      Aplicar conhecimento e tecnologia para gerar impacto real, destinando parte dos lucros ao apoio de projetos sociais e missionários.
     </td>
   </tr>
 </table>
-
-</div>
 
 ## `04` · Soluções & Entregáveis
 
