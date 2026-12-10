@@ -2,8 +2,6 @@
 
 <img src="./Feltec-Logo-Audiowide.svg" alt="Feltec" width="560" />
 
-### S O L U T I O N S
-
 **Tecnologia que Impulsiona Negócios.**
 
 Conectamos tecnologia, pessoas e propósito para transformar ideias em soluções digitais.
