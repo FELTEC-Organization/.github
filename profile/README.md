@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/feltec-logo.svg" alt="Feltec" width="560" />
+<img src="./Feltec-Logo-Audiowide.svg" alt="Feltec" width="560" />
 
 ### S O L U T I O N S
 
