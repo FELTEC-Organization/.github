@@ -18,9 +18,7 @@ Conectamos tecnologia, pessoas e propósito para transformar ideias em soluçõe
 
 A **Feltec Solutions** é uma empresa especializada em soluções tecnológicas sob medida. Desenvolvemos experiências digitais, sistemas e ferramentas que ajudam empresas a evoluírem com eficiência, segurança e inovação.
 
-Unimos **engenharia de software, experiência do usuário e visão estratégica** para transformar desafios em soluções funcionais, escaláveis e de alto impacto.
-
-> Tecnologia vai além do código: ela precisa ter propósito, resolver problemas reais e gerar resultados para pessoas e negócios.
+> Unimos **engenharia de software, experiência do usuário e visão estratégica** para transformar desafios em soluções funcionais, escaláveis e de alto impacto.
 
 ## `02` · O que fazemos
 
