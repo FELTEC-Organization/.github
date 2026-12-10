@@ -37,24 +37,35 @@ Criamos soluções personalizadas para diferentes necessidades da transformaçã
 
 <div align="center">
 
-| **MISSÃO** | **VISÃO** |
-|:--:|:--:|
-| Conectar tecnologia, pessoas e propósito para desenvolver soluções digitais que transformam o cotidiano, promovendo eficiência, inovação e impacto positivo. | Ser reconhecida como referência em qualidade, compromisso e responsabilidade na construção de soluções digitais inteligentes. |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>🎯 MISSÃO</h3>
+      Conectar tecnologia, pessoas e propósito para desenvolver soluções digitais que transformam o cotidiano, promovendo eficiência, inovação e impacto positivo.
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🚀 VISÃO</h3>
+      Ser reconhecida como referência em qualidade, compromisso e responsabilidade na construção de soluções digitais inteligentes.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>💎 VALORES</h3>
+      <strong>Integridade</strong> — ética e transparência em cada relação e entrega.<br/>
+      <strong>Confiança</strong> — relações sólidas com clientes, parceiros e equipe.<br/>
+      <strong>Humildade</strong> — aprendizado contínuo e evolução.<br/>
+      <strong>Segurança</strong> — responsabilidade com dados e informações.<br/>
+      <strong>Respeito</strong> — valorização de pessoas e ideias.<br/>
+      <strong>Responsabilidade</strong> — compromisso e excelência nas entregas.
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🌎 PROPÓSITO</h3>
+      Aplicar nossos conhecimentos técnicos para gerar impacto real, com responsabilidade social e destinando parte dos lucros ao apoio de projetos sociais e missionários.
+    </td>
+  </tr>
+</table>
 
 </div>
-
-### Nossos valores
-
-- **Integridade** — agir com ética e transparência em cada relação e entrega.
-- **Confiança** — construir relações sólidas com clientes, parceiros e equipe.
-- **Humildade** — aprender continuamente e evoluir com cada desafio.
-- **Segurança** — tratar dados, sistemas e informações com responsabilidade.
-- **Respeito** — valorizar pessoas, ideias e diferentes perspectivas.
-- **Responsabilidade** — assumir compromissos e entregar com excelência.
-
-### Nosso propósito
-
-Aplicar nossos conhecimentos técnicos para gerar impacto real, com responsabilidade social e destinando parte dos lucros ao apoio de projetos sociais e missionários.
 
 ## `04` · Soluções & Entregáveis
 
