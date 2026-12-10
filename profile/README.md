@@ -1,82 +1,119 @@
-# FELTEC
-
-A Feltec Solutions é uma empresa especializada em soluções tecnológicas sob medida, atuando com foco em desenvolvimento web, mobile e prototipação de sistemas. Unimos inovação, performance e experiência do usuário para entregar projetos eficientes, seguros e de alto impacto. Com uma equipe dedicada e apaixonada por tecnologia, ajudamos empresas a evoluírem digitalmente, oferecendo serviços personalizados que acompanham as tendências e necessidades do mercado atual.
-
-## Nossa Missão
-
-Conectar tecnologia, pessoas e propósito para desenvolver soluções digitais que transformam o cotidiano de empresas e indivíduos, promovendo eficiência, inovação e impacto positivo.
-
-## Nossos Valores
-
-- Integridade em cada entrega  
-- Respeito às pessoas e às ideias  
-- Segurança como prioridade  
-- Comprometimento com resultados  
-- Humildade para evoluir sempre  
-- Colaboração como cultura  
-- Inovação com responsabilidade  
-
-## Especializações
-
-Desenvolvimento Web, Aplicações Mobile, UI/UX Design, APIs, Microsserviços, Cloud, Integrações, Android, Java, Visual Studio, C# .NET, Angular, React.JS, Next.JS, Vue.JS, Node.JS, SQL, NoSQL, Project Management.
-
-## Contact
-
-Site: [https://feltecsolutions.com.br](https://feltecsolutions.com.br)  
-Telefone: +55 15 98122-3418
-
-# Composição da equipe
-
 <div align="center">
 
-<table width="100%">
-  <tr>
-    <th colspan="2">Manager</th>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://avatars.githubusercontent.com/u/123522640?v=4" width="80"/><br/>
-      <a href="https://github.com/Felipe-Camargo12"><strong>Felipe Camargo</strong></a><br/>
-      Head of Feltec
-    </td>
-  </tr>
+<img src="./assets/feltec-logo.svg" alt="Feltec" width="560" />
 
-  <tr>
-    <th colspan="2">Team of Programmers</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/123522640?v=4" width="70"/><br/>
-      <a href="https://github.com/Felipe-Camargo12">Felipe Camargo</a><br/>
-      Technical Lead
-    </td>
-    <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/105138037?v=4" width="70"/><br/>
-      <a href="https://github.com/AntonioALino">Antônio Lino</a><br/>
-      Full Stack Engineer
-    </td>
-  </tr>
+### S O L U T I O N S
 
-  <tr>
-    <th colspan="2">Team of Audiovisual</th>
-  </tr>
-    <tr>
-    <td colspan="2" align="center">
-      <a href="https://www.instagram.com/coimbra.editor/">
-        <img src="https://instagram.fsod2-1.fna.fbcdn.net/v/t51.2885-19/616302206_18121010182564797_1628139107501308380_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby42MTEuYzIifQ&_nc_ht=instagram.fsod2-1.fna.fbcdn.net&_nc_cat=109&_nc_oc=Q6cZ2QFXrW1LflF8SYRTIX5zyf4vXqWFPJf_VwxR4xH3Z3lTQfwjt4P9nqT-9yGhR5_iwqA&_nc_ohc=WnT4Z7gE9ZAQ7kNvwGx4DtX&_nc_gid=jGuJGnk5-8bNS-rSbViiSg&edm=AP4sbd4BAAAA&ccb=7-5&oh=00_AfuVqK0biHStsCcjIARC3K8nYvpNTSHt8CkWs_iULSEmaQ&oe=699109EF&_nc_sid=7a9f4b" width="80" alt="Gabriel Coimbra"/><br/>
-      </a>
-      <a href="https://www.instagram.com/coimbra.editor/"><strong>Gabriel Coimbra</strong></a><br/>
-      Visual Storryteller/Editor
-       </td>
-  </tr>
+**Tecnologia que Impulsiona Negócios.**
 
-</table>
+Conectamos tecnologia, pessoas e propósito para transformar ideias em soluções digitais.
+
+[![Website](https://img.shields.io/badge/WEBSITE-feltecsolutions.com.br-077DF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.feltecsolutions.com.br/)
+[![E-mail](https://img.shields.io/badge/E--MAIL-feltec.solutions%40gmail.com-159BE2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:feltec.solutions@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WHATSAPP-%2B55%2015%2098122--3418-077DF8?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5515981223418)
 
 </div>
 
 ---
 
-<p align="center">
-  <strong>Feltec Solutions</strong><br/>
-  Tecnologia com propósito, inovação com resultado.
-</p>
+## `01` · Sobre a Feltec
+
+A **Feltec Solutions** é uma empresa especializada em soluções tecnológicas sob medida. Desenvolvemos experiências digitais, sistemas e ferramentas que ajudam empresas a evoluírem com eficiência, segurança e inovação.
+
+Unimos **engenharia de software, experiência do usuário e visão estratégica** para transformar desafios em soluções funcionais, escaláveis e de alto impacto.
+
+> Tecnologia vai além do código: ela precisa ter propósito, resolver problemas reais e gerar resultados para pessoas e negócios.
+
+## `02` · O que fazemos
+
+Criamos soluções personalizadas para diferentes necessidades da transformação digital:
+
+| Especialidade | Como ajudamos |
+|:--|:--|
+| **Desenvolvimento Web** | Sites institucionais, landing pages, plataformas e aplicações web responsivas. |
+| **Aplicações Mobile** | Aplicativos sob medida, com foco em usabilidade, desempenho e segurança. |
+| **UI/UX & Prototipação** | Pesquisa, interfaces e protótipos interativos para transformar ideias em experiências. |
+| **Sistemas & Manutenção** | Evolução de sistemas, correções, suporte técnico e melhorias contínuas. |
+| **APIs & Integrações** | APIs, comunicação entre plataformas e integração de serviços. |
+| **Cloud & Automação** | Microsserviços, soluções em nuvem e automações para otimizar processos. |
+
+## `03` · Nossa essência
+
+<div align="center">
+
+| **MISSÃO** | **VISÃO** |
+|:--:|:--:|
+| Conectar tecnologia, pessoas e propósito para desenvolver soluções digitais que transformam o cotidiano, promovendo eficiência, inovação e impacto positivo. | Ser reconhecida como referência em qualidade, compromisso e responsabilidade na construção de soluções digitais inteligentes. |
+
+</div>
+
+### Nossos valores
+
+- **Integridade** — agir com ética e transparência em cada relação e entrega.
+- **Confiança** — construir relações sólidas com clientes, parceiros e equipe.
+- **Humildade** — aprender continuamente e evoluir com cada desafio.
+- **Segurança** — tratar dados, sistemas e informações com responsabilidade.
+- **Respeito** — valorizar pessoas, ideias e diferentes perspectivas.
+- **Responsabilidade** — assumir compromissos e entregar com excelência.
+
+### Nosso propósito
+
+Aplicar nossos conhecimentos técnicos para gerar impacto real, com responsabilidade social e destinando parte dos lucros ao apoio de projetos sociais e missionários.
+
+## `04` · Tecnologias
+
+Selecionamos ferramentas e tecnologias de acordo com os desafios e objetivos de cada projeto.
+
+**Frontend & Mobile**
+
+`React` · `Next.js` · `Angular` · `Vue.js` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `Tailwind CSS` · `Material UI` · `Android`
+
+**Backend**
+
+`C#` · `.NET` · `Node.js` · `NestJS` · `Java` · `Python` · `C++`
+
+**Dados & Infraestrutura**
+
+`PostgreSQL` · `MySQL` · `MongoDB` · `SQL` · `NoSQL` · `Docker` · `Cloud` · `Git`
+
+**Produto & Qualidade**
+
+`Figma` · `Postman` · `APIs REST` · `UI/UX` · `Project Management`
+
+## `05` · Nossa equipe
+
+Pessoas com diferentes especialidades, trabalhando em conjunto para transformar ideias em entregas consistentes.
+
+<div align="center">
+
+| **GESTÃO & LIDERANÇA TÉCNICA** | **ENGENHARIA FULL STACK** | **AUDIOVISUAL** |
+|:--:|:--:|:--:|
+| <img src="https://avatars.githubusercontent.com/u/123522640?v=4" width="88" alt="Felipe Camargo" /> | <img src="https://avatars.githubusercontent.com/u/105138037?v=4" width="88" alt="Antônio Lino" /> | 🎬 |
+| **[Felipe Camargo](https://github.com/Felipe-Camargo12)** | **[Antônio Lino](https://github.com/AntonioALino)** | **[Gabriel Coimbra](https://www.instagram.com/coimbra.editor/)** |
+| Head of Feltec · Technical Lead | Full Stack Engineer | Visual Storyteller / Editor |
+| [GitHub](https://github.com/Felipe-Camargo12) | [GitHub](https://github.com/AntonioALino) | [Instagram](https://www.instagram.com/coimbra.editor/) |
+
+</div>
+
+## `06` · Contato
+
+<div align="center">
+
+**Vamos construir algo incrível juntos?**
+
+[**feltecsolutions.com.br**](https://www.feltecsolutions.com.br/)  
+[feltec.solutions@gmail.com](mailto:feltec.solutions@gmail.com)  
+[+55 (15) 98122-3418](https://wa.me/5515981223418)
+
+</div>
+
+---
+
+<div align="center">
+
+**FELTEC SOLUTIONS**  
+Tecnologia com propósito. Inovação com resultado.
+
+<sub>© Feltec Solutions · Todos os direitos reservados.</sub>
+
+</div>
